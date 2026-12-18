@@ -57,7 +57,7 @@ function renderHomeNewsCard(article) {
       </div>
 
       <h3><a href="${escapeHomeAttribute(url)}">${escapeHomeHtml(title)}</a></h3>
-      <a class="home-news-card__link" href="${escapeHomeAttribute(url)}" aria-label="Read ${escapeHomeAttribute(article.title || title)}">Read update <span aria-hidden="true">→</span></a>
+      <a class="home-news-card__link" href="${escapeHomeAttribute(url)}" aria-label="Read ${escapeHomeAttribute(article.title || title)}">Read Story <span aria-hidden="true">→</span></a>
     </div>
   </article>`;
 }

@@ -1,4 +1,7 @@
 document.addEventListener("DOMContentLoaded", async () => {
+  // Ensure the skip link works on existing pages and generated articles.
+  const main = document.querySelector("main");
+  if (main && !main.id) main.id = "main-content";
   // Load the shared header and footer.
   await Promise.all([
     loadInclude('[data-include="header"]', "/includes/header.html"),

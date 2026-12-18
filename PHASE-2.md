@@ -1,0 +1,2 @@
+# RSF Phase 2 — Design Framework
+Overlay only. Install in redesign-2027, not main. Existing assets, video, news JSON, news editor, builder and workflow are not replaced. The uploaded home-news.js is deliberately not overwritten. Serve repository root with Live Server. Resources is an initial internal directory pending approved external links. Contact form and historical content completion remain later work. No DNS or hosting changes.

@@ -178,3 +178,5 @@
     transition: none;
   }
 }
+
+.home-news-card{border-radius:18px}.home-news-card__meta span{color:#a74a0c}.home-news-card h3{font-family:Georgia,"Times New Roman",serif;font-size:1.45rem}.home-news-card__body{padding:24px}

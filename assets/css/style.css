@@ -686,3 +686,24 @@ img {
     gap: 6px;
   }
 }
+
+/* Phase 2: Foundation design framework */
+:root{--wrap:1240px;--orange:#ed7a2a;--soft:#f4f7f9;--radius:18px;--shadow:0 12px 36px #0b2d4c12}
+body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#fff}
+h1,h2,.hero h1,.interior-hero h1,.section-heading h2,.split h2,.cta-band h2{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:-.035em;line-height:1.08}
+a:focus-visible,button:focus-visible{outline:3px solid #157ca8;outline-offset:4px}
+.skip-link{position:absolute;left:12px;top:12px;z-index:100;background:#fff;color:var(--navy);padding:12px;transform:translateY(-200%)}.skip-link:focus{transform:none}
+.site-header{background:white;position:relative;z-index:10;border-bottom:1px solid var(--line)}
+.nav-wrap{height:100px;gap:24px}.main-nav{gap:clamp(10px,1.4vw,23px);font-size:.86rem}.main-nav a{white-space:nowrap}.main-nav .nav-cta,.button.primary{background:var(--orange);color:#142231}.main-nav .nav-cta.active-page{color:#142231}.button,.main-nav .nav-cta,.menu-button{border-radius:9px}.button:hover{filter:brightness(.95)}
+.hero{min-height:560px}.hero-content{padding:90px 0}.hero h1{max-width:780px;font-size:clamp(2.7rem,5.4vw,5rem)}.hero-copy{max-width:650px}.hero-overlay{background:linear-gradient(90deg,#071c2ff5,#071c2fc9 60%,#071c2f55)}
+.impact-grid strong{font-size:clamp(1.55rem,2.5vw,2.3rem);color:#fff}.impact-grid div{padding:12px 22px}.impact-grid div:last-child{border-right:0}
+.mission-intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.mission-intro h2{font-size:clamp(2rem,4vw,3.5rem);margin:0}.mission-intro p:not(.eyebrow){font-size:1.12rem;color:var(--muted)}
+.image-frame:after{display:none}.image-frame img{border-radius:var(--radius);box-shadow:var(--shadow);min-height:0;aspect-ratio:4/3;object-fit:cover}.feature-card,.sidebar-card,.list-card,.project-card,.news-card{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}.feature-card{background:white;border:1px solid var(--line);border-top:4px solid var(--sky);transition:transform .2s}.feature-card>span{color:#a74a0c}.check-list li:before{color:#a74a0c}.footer-grid img{border-radius:8px}.footer-bottom a{text-decoration:underline}.site-footer a:hover{text-decoration:underline}.interior-hero{padding:76px 0}.section{padding:76px 0}
+@media(max-width:1100px){.utility{display:none}.nav-wrap{height:80px}.menu-button{display:block;border:1px solid var(--line);background:#fff;padding:10px 16px;font-weight:700}.main-nav{display:none;position:absolute;top:80px;left:0;right:0;background:#fff;padding:16px 24px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:4px;max-height:calc(100vh - 80px);overflow:auto}.main-nav.open{display:flex}.main-nav a{padding:8px 0}.main-nav .nav-cta{padding:10px 14px}}
+@media(max-width:700px){.mission-intro{grid-template-columns:1fr;gap:18px}.hero{min-height:0}.hero-content{padding:72px 0}.hero h1{font-size:clamp(2.4rem,10vw,3.4rem)}.section{padding:52px 0}.impact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-grid div{padding:12px 8px;border:0}.impact-grid span{font-size:.68rem}.interior-hero{padding:55px 0}.footer-grid{gap:28px}}
+@media(prefers-reduced-motion:reduce){.feature-card{transition:none}.feature-card:hover{transform:none}}
+
+/* Phase 2.1: keep presentation graphics intact and contact CTA consistent. */
+.main-nav .nav-cta.active-page,.main-nav .nav-cta:hover{box-shadow:none;border:0;color:#142231}
+.image-frame img.presentation-image{aspect-ratio:auto;height:auto;min-height:0;object-fit:contain}
+.project-card img.presentation-image{object-fit:contain;background:#eef2f5}
