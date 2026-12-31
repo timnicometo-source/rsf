@@ -707,3 +707,15 @@ a:focus-visible,button:focus-visible{outline:3px solid #157ca8;outline-offset:4p
 .main-nav .nav-cta.active-page,.main-nav .nav-cta:hover{box-shadow:none;border:0;color:#142231}
 .image-frame img.presentation-image{aspect-ratio:auto;height:auto;min-height:0;object-fit:contain}
 .project-card img.presentation-image{object-fit:contain;background:#eef2f5}
+
+/* Final content update: preserve banquet and group photo focal points. */
+.project-card img.banquet-photo { object-position: center 62%; }
+.project-card img.grant-recipients-photo { object-position: center 18%; }
+.minutes-year { border: 1px solid var(--line); border-radius: 12px; margin: 16px 0; background: #fff; overflow: hidden; }
+.minutes-year summary { padding: 17px 20px; cursor: pointer; font-weight: 750; color: var(--navy); }
+.minutes-year summary:focus-visible { outline: 3px solid #157ca8; outline-offset: -4px; }
+.minutes-year[open] summary { background: var(--soft); border-bottom: 1px solid var(--line); }
+.minutes-list { padding: 0 20px; }
+.minutes-list .document-row:last-child { border-bottom: 0; }
+.minutes-list .document-row a { flex-shrink: 0; }
+@media(max-width:600px) { .minutes-list { padding: 0 14px; } .project-card img.grant-recipients-photo { height: auto; aspect-ratio: 3 / 2; object-fit: contain; background: #111; } }
